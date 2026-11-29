@@ -2986,7 +2986,7 @@ function renderProjects() {
         '<a href="https://github.com/halilunaziru73-creator/' + p.repo + '" target="_blank">Repository &rarr;</a>' +
         (p.videos ? '<a href="' + p.videos + '" target="_blank">Videos &rarr;</a>' : '') +
         (p.dataDoi ? '<a href="https://doi.org/' + p.dataDoi + '" target="_blank" style="border: 2px solid #2E7DE8; border-radius: 14px; padding: 3px 10px; display: inline-block; font-weight: 700; color: #2E7DE8;">Data &rarr;</a>' : '') +
-        (p.exe ? '<a href="' + p.exe + '" rel="noopener" style="background: #2E7DE8; border: 2px solid #2E7DE8; border-radius: 14px; padding: 3px 12px; display: inline-block; font-weight: 800; color: #FFFFFF;">&#11015; Download ' + (p.exeLabel || 'software') + '</a>' : '') +
+        (p.exe ? '<a class="dl-exe" href="' + p.exe + '" rel="noopener" style="background: #2E7DE8; border: 2px solid #2E7DE8; border-radius: 14px; padding: 3px 12px; display: inline-block; font-weight: 800; color: #FFFFFF;">&#11015; Download ' + (p.exeLabel || 'software') + '</a>' : '') +
         (p.zip ? '<a href="' + p.zip + '" rel="noopener" style="border: 2px solid #2E7DE8; border-radius: 14px; padding: 3px 10px; display: inline-block; font-weight: 700; color: #2E7DE8;">&#11015; Download zip &rarr;</a>' : '') +
         (p.release ? '<a href="' + p.release + '" target="_blank" rel="noopener" style="border: 2px solid #2E7DE8; border-radius: 14px; padding: 3px 10px; display: inline-block; font-weight: 700; color: #2E7DE8;">Release notes &rarr;</a>' : '') +
         (p.software ? '<a href="' + p.software + '" target="_blank" rel="noopener" style="border: 2px solid #2E7DE8; border-radius: 14px; padding: 3px 10px; display: inline-block; font-weight: 700; color: #2E7DE8;">&#11015; Download software &rarr;</a>' : '') +
@@ -3778,6 +3778,8 @@ html body #projects .project-card.project-card{background:linear-gradient(180deg
 html body #projects .project-card .project-body{background:transparent!important}
 html body #projects .project-card .project-links a{background:rgba(255,248,226,.55)!important}
 html body #projects .project-card .project-links a:hover{background:#2E7DE8!important}
+html body #projects .project-card .project-links a.dl-exe{background:#2E7DE8!important;color:#fff!important;border-color:#2E7DE8!important;opacity:1!important;filter:none!important;text-shadow:none!important}
+html body #projects .project-card .project-links a.dl-exe:hover{background:#1F5FBF!important;border-color:#1F5FBF!important}
 html body #projects .project-card h3,html body #projects .project-card p{color:#2B1D03!important}
 </style>
 <style id="exp-pub-soft">
